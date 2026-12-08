@@ -48,7 +48,22 @@ It combines machine learning, exploratory data analysis, business analytics, and
 - Target variable: `Churn`
 
 The dataset includes customer demographics, subscribed services, contract types, payment methods, and billing information.
+## 🖥️ Application Screenshots
 
+### 1. Main Dashboard
+![Customer Churn Dashboard](screenshots/dashboard.png)
+
+### 2. Customer Churn Analysis
+![Churn Analysis](screenshots/churn_analysis.png)
+
+### 3. Customer Behaviour Analysis
+![Customer Behaviour Analysis](screenshots/customer_behaviour.png)
+
+### 4. Model Performance
+![Model Performance](screenshots/model_performance.png)
+
+### 5. Customer Churn Prediction
+![Churn Prediction](screenshots/prediction.png)
 ## ✨ Project Features
 
 ### 1. Exploratory Data Analysis (EDA)
