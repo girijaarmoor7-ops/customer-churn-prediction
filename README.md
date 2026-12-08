@@ -1,85 +1,106 @@
 # Customer Churn Prediction and Retention Analysis
 
-## Project Overview
+An end-to-end Machine Learning project that predicts customer churn, analyzes customer behavior, and provides business insights to support customer retention strategies.
 
-Customer Churn Prediction is a machine learning project that identifies customers who are more likely to leave a telecommunications company.
+## 🚀 Live Application
 
-The project uses customer information, service details, contract types and billing information to predict churn and provide useful business insights.
+**Try the application here:**
 
-## Objectives
+[Customer Churn Prediction – Live Demo](https://girijaarmoor7-ops-customer-churn-prediction-app-ugmo9f.streamlit.app/)
+
+## 📌 Project Overview
+
+Customer Churn Prediction is a machine learning project designed to identify telecommunications customers who are more likely to discontinue their services.
+
+The system analyzes customer demographics, service subscriptions, contract information, and billing details to estimate churn probability.
+
+It combines machine learning, exploratory data analysis, business analytics, and an interactive Streamlit application to support data-driven customer retention decisions.
+
+## 🎯 Objectives
 
 - Analyze customer churn patterns.
 - Identify factors associated with customer churn.
-- Build and evaluate machine learning models.
-- Predict customer churn using customer details.
-- Support customer retention decisions through analytics.
+- Develop and evaluate machine learning models.
+- Predict customer churn using customer information.
+- Provide business insights to support customer retention decisions.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Python
-- Pandas and NumPy
-- Scikit-learn
-- Matplotlib and Seaborn
-- Streamlit
-- Joblib
-- Jupyter Notebook
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| Pandas | Data manipulation |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Streamlit | Interactive web application |
+| Joblib | Model serialization |
+| Jupyter Notebook | Data analysis and experimentation |
 
-## Dataset
+## 📊 Dataset
 
 **Dataset:** IBM Telco Customer Churn Dataset
 
 - Original records: 7,043
 - Records after cleaning: 7,032
-- Original features: 20 input features after removing customer ID
-- Target variable: Churn
+- Input features: 20 before feature selection
+- Target variable: `Churn`
 
-The dataset contains customer demographics, services, contract information, payment methods and billing details.
+The dataset includes customer demographics, subscribed services, contract types, payment methods, and billing information.
 
-## Project Features
+## ✨ Project Features
 
-### 1. Exploratory Data Analysis
-- Customer churn distribution
-- Customer and service analysis
-- Data cleaning and preprocessing
+### 1. Exploratory Data Analysis (EDA)
+- Customer churn distribution.
+- Customer demographics and service analysis.
+- Data cleaning and preprocessing.
+- Identification of important churn patterns.
 
 ### 2. Business Analytics Dashboard
-- Total customers and churned customers
-- Overall churn rate
-- Churn by contract type
-- Churn by tenure
-- Churn by internet service
-- Churn by payment method
-- Churn by monthly charges
-- Churn by technical support
+- Total customers and churned customers.
+- Overall customer churn rate.
+- Churn analysis by contract type.
+- Churn analysis by customer tenure.
+- Churn analysis by internet service.
+- Churn analysis by payment method.
+- Churn analysis by monthly charges.
+- Churn analysis by technical support.
 
-### 3. Machine Learning
+### 3. Machine Learning Models
+The following models were developed and evaluated:
+
 - Logistic Regression
 - Reduced Logistic Regression
 - Random Forest
 - Tuned Random Forest
-- Model comparison and threshold optimization
+
+Model comparison and probability threshold optimization were performed to improve churn detection.
 
 ### 4. Model Explainability
-- Feature coefficient analysis
-- Features associated with higher churn
-- Features associated with lower churn
+- Feature coefficient analysis.
+- Identification of features associated with higher churn.
+- Identification of features associated with lower churn.
 
 ### 5. Customer Churn Prediction
-- Interactive Streamlit application
-- Customer information input form
-- Estimated churn probability
-- Churn risk classification
-- Suggested retention action
+- Interactive customer information form.
+- Estimated churn probability.
+- Churn risk classification.
+- Suggested customer retention actions.
 
-## Selected Model
+## 🤖 Selected Machine Learning Model
 
 **Reduced Logistic Regression**
 
-The selected model uses 15 input features after feature selection.
+The Reduced Logistic Regression model was selected after comparing multiple machine learning approaches.
 
-### Model Evaluation
+- Selected features: 15
+- Probability threshold: Optimized using validation data.
+- Evaluation: Performed on test data.
 
-| Metric | Test Result |
+### Model Performance
+
+| Evaluation Metric | Test Result |
 |---|---:|
 | Accuracy | 73.56% |
 | Precision | 50.18% |
@@ -87,12 +108,12 @@ The selected model uses 15 input features after feature selection.
 | F1-Score | 60.51% |
 | ROC-AUC | 83.40% |
 
-The probability threshold was selected using validation data.
+The model achieved a ROC-AUC score of 83.40%, indicating its ability to distinguish between customers who churn and those who do not.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
-Customer_Churn_Prediction/
+customer-churn-prediction/
 │
 ├── dataset/
 │   └── Telco-Customer-Churn.csv
@@ -115,7 +136,7 @@ Customer_Churn_Prediction/
 └── README.md
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
 ### 1. Clone the repository
 
@@ -123,7 +144,7 @@ Customer_Churn_Prediction/
 git clone https://github.com/girijaarmoor7-ops/customer-churn-prediction.git
 ```
 
-### 2. Open the project folder
+### 2. Navigate to the project directory
 
 ```bash
 cd customer-churn-prediction
@@ -141,20 +162,33 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The application will open in your web browser.
+The application will open in your default web browser.
 
-## Future Enhancements
+## 🌐 Deployment
 
-- Add more machine learning algorithms.
-- Improve model performance through hyperparameter tuning.
-- Add customer segmentation.
-- Develop advanced retention recommendation strategies.
-- Deploy the application online.
+The application is deployed using **Streamlit Community Cloud** and connected to the GitHub repository.
 
-## Disclaimer
+**Live Application:**  
+https://girijaarmoor7-ops-customer-churn-prediction-app-ugmo9f.streamlit.app/
 
-The churn probability is a machine learning estimate based on the available dataset. It does not guarantee future customer behavior.
+## 🔮 Future Enhancements
 
-## Author
+- Explore additional machine learning algorithms.
+- Improve model performance through further experimentation.
+- Introduce customer segmentation.
+- Develop more advanced retention recommendation strategies.
+- Enhance dashboard visualizations and reporting.
 
-Developed as a machine learning project focused on customer churn prediction and retention analysis.
+## ⚠️ Disclaimer
+
+The churn probability is a machine learning estimate based on historical customer data. It does not guarantee future customer behavior.
+
+## 👩‍💻 Author
+
+Developed as a Machine Learning project focused on Customer Churn Prediction and Retention Analysis.
+
+**GitHub Repository:**  
+https://github.com/girijaarmoor7-ops/customer-churn-prediction
+
+**Live Project:**  
+https://girijaarmoor7-ops-customer-churn-prediction-app-ugmo9f.streamlit.app/
